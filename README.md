@@ -1,3 +1,5 @@
+<p align="center"><img src="hb-classic-banner.svg" alt="Loresmith — Interactive fiction and adventure authoring; Honey Badger Universe" width="960"></p>
+
 # Loresmith
 
 [![Rust](https://img.shields.io/badge/Rust-1.95%2B-orange)](https://www.rust-lang.org/)
