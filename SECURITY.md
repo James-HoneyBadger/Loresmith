@@ -17,7 +17,7 @@ Instead, use one of the following options:
 
 1. Open a private report through GitHub Security Advisories:
    https://github.com/James-HoneyBadger/Loresmith/security/advisories/new
-2. Contact the maintainer directly at: james@honey-badger.org
+2. Contact the maintainer directly at: james@amiga-fan.net
 
 Please include:
 
