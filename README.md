@@ -2,6 +2,8 @@
 
 # Loresmith
 
+*Honey Badger Universe LLC*
+
 [![Rust](https://img.shields.io/badge/Rust-1.95%2B-orange)](https://www.rust-lang.org/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-6.0.4-green.svg)]()
